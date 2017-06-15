@@ -34,8 +34,8 @@
 
 #### Outcomes
 
-   - Michael Alo to organise Meetup for the first or second week of July. With venue from Nick and input from Mark
-   - Andy Kitchen to organise event with Michael at RMIT around the 27th.
+   - Michael Alo to organise Meetup for the first or second week of July. With venue from Nick and input from Mark. Topic is time series prediction.
+   - Michael S. to organise event with at RMIT around the 27th with Andy Kitchen speaking.
 
 #### Notes
 
