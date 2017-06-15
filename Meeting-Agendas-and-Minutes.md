@@ -7,7 +7,7 @@
       - Alex Ross
       - Max Lynam
       - Jonathan Tay
-      - Jesse
+      - Jesse Cooper
    * Possible Initiatives:
       - Video Recordings
       - 2017 Unconference
