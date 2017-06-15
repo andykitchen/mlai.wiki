@@ -14,6 +14,11 @@
       - Website Update
       - IJCAI Outreach
       - New Event Types
+   * Communicating in the future
+      - This Wiki
+      - Mailing List: https://groups.google.com/forum/#!forum/mlai-organisers
+      - Github Project Page: https://github.com/andykitchen/mlai/projects
+   * Next Meeting
 
 #### Minutes
 ...
