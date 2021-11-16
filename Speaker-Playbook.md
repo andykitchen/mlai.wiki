@@ -9,6 +9,10 @@ You can totally MC that night if you want to, or you can ask
 someone else to MC if you prefer. Good idea to arrive a little
 bit early either way.
 
+Organizers keep track of stuff in the organizer spreadsheet.
+Try and keep it up to date.
+
+
 ### The basics
 -   Venue
 -   MC
